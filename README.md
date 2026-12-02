@@ -217,6 +217,14 @@ Validation procedures included:
 
 [View Validation Results](reports/validation_checks.csv)
 
+### Financial Reconciliation and Reproducibility
+
+- Passed seven additional cross-report financial reconciliation checks.
+- Verified consistency of revenue, gross profit and operating profit across relevant reports.
+- Achieved 26 out of 26 combined validation and reconciliation checks.
+- Successfully reproduced the complete analytical pipeline from a fresh GitHub clone in an isolated Python environment on macOS.
+- Confirmed that regenerated financial results match the original analysis.
+
 ## SQL Analytical Techniques
 
 - Common Table Expressions (CTEs)
