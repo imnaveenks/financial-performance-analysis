@@ -336,6 +336,6 @@ University of Western Australia
 
 ---
 
-*Independent analytics portfolio project demonstrating financial analysis, SQL, Python, data validation and business intelligence capabilities.
+Independent analytics portfolio project demonstrating financial analysis, SQL, Python, data validation and business intelligence capabilities.
 
 Portfolio Website | GitHub
