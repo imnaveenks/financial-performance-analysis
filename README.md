@@ -1,225 +1,341 @@
-Financial Performance & Profitability Analysis
+# Financial Performance & Profitability Analysis
 
-Apex Retail Australia | 2023–2025
+### Apex Retail Australia | 2023–2025
 
-Python | SQL | SQLite | Pandas | Tableau | Financial Analytics
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
-Project Overview
+---
 
-An end-to-end financial analytics project designed to evaluate the financial performance, profitability and budget efficiency of a simulated Australian retail organisation.
+## Project Overview
 
-The project investigates whether revenue growth translates into sustainable profitability by analysing transactional sales, cost of goods sold, operating expenditure, departmental performance and budget variances.
+An end-to-end financial analytics project evaluating the financial performance, profitability and budget efficiency of a simulated Australian retail organisation.
 
-Interactive Dashboard
+The project investigates whether revenue growth translates into sustainable profitability through transactional sales analysis, financial modelling, cost analysis, budget variance reporting and interactive business intelligence.
 
-View the Executive Financial Dashboard on Tableau Public
+## Executive Dashboard
 
-The dashboard includes:
+**[View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/naveen.ks/viz/FinancialPerformanceProfitabilityAnalysis_17962308011650/ExecutiveFinancialDashboard)**
 
-* Executive financial KPIs
-* Annual revenue and operating profit trends
-* Operating margin analysis
-* Departmental profitability
-* Budget versus actual revenue
-* Interactive year and department filters
+| Key Performance Indicator | 2023–2025 |
+|---|---:|
+| Total Revenue | $41.30M |
+| Gross Profit | $11.18M |
+| Operating Expenses | $6.48M |
+| Operating Profit | $4.70M |
+| Gross Margin | 27.08% |
+| Operating Margin | 11.39% |
 
-Business Objectives
+The interactive dashboard provides:
 
-* Evaluate revenue growth and financial performance.
-* Identify drivers of declining profitability.
-* Assess departmental and product-level profitability.
-* Investigate budget-to-actual variances.
-* Analyse operating expenditure and cost pressures.
-* Develop evidence-based commercial recommendations.
+- Executive financial KPIs
+- Annual revenue and operating profit trends
+- Operating margin analysis
+- Departmental profitability
+- Budget versus actual revenue
+- Interactive year and department filters
 
-Dataset Overview
+---
 
-Attribute	Description
-Organisation	Apex Retail Australia (fictional)
-Reporting period	January 2023 – December 2025
-Sales transactions	50,000
-Products	20
-Departments	5
-Australian states	5
-Budget records	180
-Operating expense records	900
-Currency	AUD
-Data source	Programmatically generated synthetic data
+## Business Objectives
 
-The dataset was generated using Python and NumPy with a fixed random seed to support reproducibility.
+- Evaluate financial performance and revenue growth.
+- Identify drivers of declining profitability.
+- Assess departmental and product-level profitability.
+- Investigate budget-to-actual variances.
+- Analyse operating expenditure and cost pressures.
+- Develop evidence-based commercial recommendations.
 
-Technical Architecture
+## Dataset Overview
 
-Synthetic Data Generation → Data Validation → Data Transformation → SQLite Database → SQL Financial Analysis → Tableau Dashboard → Business Recommendations
+| Attribute | Description |
+|---|---|
+| Organisation | Apex Retail Australia (fictional) |
+| Reporting Period | January 2023 – December 2025 |
+| Sales Transactions | 50,000 |
+| Products | 20 |
+| Departments | 5 |
+| Australian States | 5 |
+| Budget Records | 180 |
+| Operating Expense Records | 900 |
+| Currency | AUD |
+| Data Source | Synthetic data generated using Python |
 
-Tools and Technologies
+The dataset was generated programmatically using a fixed random seed to support reproducibility.
 
-Technology	Application
-Python	Data generation, processing and automation
-Pandas	Data cleaning, transformation and validation
-NumPy	Synthetic data simulation
-SQLite	Relational database management
-SQL	Financial modelling and analytical queries
-Tableau	Interactive executive reporting
-Git & GitHub	Version control and project documentation
+---
 
-Financial Performance Summary
+## Technical Architecture
 
-Financial Metric	2023	2024	2025
-Revenue	$11.95M	$13.85M	$15.50M
-Gross Profit	$3.59M	$3.78M	$3.82M
-Operating Expenses	$1.82M	$2.15M	$2.51M
-Operating Profit	$1.77M	$1.63M	$1.31M
-Gross Margin	30.05%	27.28%	24.62%
-Operating Margin	14.79%	11.77%	8.43%
+```mermaid
+flowchart TD
+    A[Synthetic Data Generation] --> B[Data Validation]
+    B --> C[Data Transformation]
+    C --> D[SQLite Database]
+    D --> E[SQL Financial Analysis]
+    E --> F[Financial Reports]
+    E --> G[Tableau Dashboard]
+    F --> H[Business Recommendations]
+    G --> H
+```
 
-Key Findings
+## Tools and Technologies
 
-1. Revenue Growth Without Profitability Growth
+| Technology | Application |
+|---|---|
+| Python | Data generation and processing |
+| Pandas | Data transformation and validation |
+| NumPy | Synthetic data simulation |
+| SQLite | Relational database management |
+| SQL | Financial modelling and analytical queries |
+| Tableau | Interactive executive reporting |
+| Git & GitHub | Version control and documentation |
 
-Revenue increased by approximately 29.8% between 2023 and 2025, while operating profit declined by approximately 26.0%.
+---
 
-Operating margin decreased from 14.79% to 8.43%, representing a decline of 6.36 percentage points.
+## Financial Performance Analysis
 
-2. Electronics Profitability Pressure
+| Financial Metric | 2023 | 2024 | 2025 |
+|---|---:|---:|---:|
+| Revenue | $11.95M | $13.85M | $15.50M |
+| Gross Profit | $3.59M | $3.78M | $3.82M |
+| Operating Expenses | $1.82M | $2.15M | $2.51M |
+| Operating Profit | $1.77M | $1.63M | $1.31M |
+| Gross Margin | 30.05% | 27.28% | 24.62% |
+| Operating Margin | 14.79% | 11.77% | 8.43% |
 
-Electronics generated $6.52 million in revenue in 2025, making it the largest department by revenue.
+### Key Financial Findings
 
-However, it recorded an operating margin of only 0.93% and an operating profit of approximately $60,783.
+#### 1. Revenue Growth Without Profitability Growth
 
-The department also recorded a revenue shortfall of approximately $658,000 against budget.
+Between 2023 and 2025:
 
-3. Departmental Profitability Differences
+- Revenue increased by approximately **29.8%**.
+- Operating profit declined by approximately **26.0%**.
+- Operating expenses increased by approximately **37.7%**.
+- Operating margin declined by **6.36 percentage points**.
 
-Department	2025 Revenue	Operating Profit	Operating Margin
-Furniture	$4.60M	$549,504	11.95%
-Home Appliances	$3.20M	$500,690	15.62%
-Accessories	$738,730	$103,514	14.01%
-Office Supplies	$442,037	$92,285	20.88%
-Electronics	$6.52M	$60,783	0.93%
+The results demonstrate that revenue growth alone does not necessarily translate into improved profitability.
 
-Office Supplies achieved the highest operating margin, while Furniture generated the highest absolute operating profit in 2025.
+#### 2. Electronics Profitability Pressure
 
-4. Operating Expense Growth
+Electronics was the largest department by revenue in 2025.
 
-Operating expenditure increased by approximately $360,504 between 2024 and 2025.
+However, its financial performance revealed significant profitability pressure:
 
-Salaries represented the largest expense increase, contributing approximately $188,361, or 52.2% of the total increase.
+- Revenue: **$6.52 million**
+- Operating Profit: **$60,783**
+- Operating Margin: **0.93%**
+- Revenue Budget Shortfall: **$657,995**
 
-5. Budget Performance
+This highlights the importance of monitoring profitability alongside revenue contribution.
 
-Furniture exceeded its 2025 revenue budget by 88.01%, while Electronics underperformed its revenue budget by 9.17%.
+#### 3. Departmental Profitability
 
-These differences highlight the importance of evaluating budget assumptions alongside actual revenue and profitability.
+| Department | 2025 Revenue | Operating Profit | Operating Margin |
+|---|---:|---:|---:|
+| Furniture | $4.60M | $549,504 | 11.95% |
+| Home Appliances | $3.20M | $500,690 | 15.62% |
+| Accessories | $738,730 | $103,514 | 14.01% |
+| Office Supplies | $442,037 | $92,285 | 20.88% |
+| Electronics | $6.52M | $60,783 | 0.93% |
 
-6. Product-Level Profitability
+Office Supplies achieved the highest operating margin, while Furniture generated the highest absolute operating profit.
 
-In 2025, laptops generated approximately $4.27 million in revenue and $888,901 in gross profit.
+#### 4. Operating Expense Drivers
 
-USB hubs achieved a gross margin of 41.26%, compared with 15.00% for desks.
+Operating expenses increased by approximately $360,504 between 2024 and 2025.
 
-Product-level analysis demonstrates why revenue contribution and profit margins should be evaluated together.
+| Expense Category | Annual Increase |
+|---|---:|
+| Salaries | $188,361 |
+| Rent | $69,443 |
+| Marketing | $47,667 |
+| Logistics | $37,866 |
+| Utilities | $17,167 |
 
-Business Recommendations
+Salaries contributed approximately **52.2%** of the total operating expense increase.
 
-* Pricing and procurement: Review Electronics pricing, supplier costs and discount strategies to investigate margin improvement opportunities.
-* Product portfolio: Evaluate higher-margin products and their potential contribution to overall profitability.
-* Cost management: Investigate salary expenditure and workforce productivity alongside operational requirements.
-* Budget planning: Recalibrate departmental budgets using historical performance and realistic cost assumptions.
-* Performance monitoring: Track revenue growth alongside gross margin, operating margin and budget variances.
+#### 5. Budget Variance Analysis
+
+| Department | 2025 Revenue Variance |
+|---|---:|
+| Furniture | +88.01% |
+| Office Supplies | +80.71% |
+| Home Appliances | +51.17% |
+| Accessories | +51.00% |
+| Electronics | -9.17% |
+
+The differences highlight the need to evaluate departmental budget assumptions alongside actual revenue and profitability.
+
+#### 6. Product-Level Profitability
+
+In 2025:
+
+- Laptops generated approximately $4.27M in revenue and $888,901 in gross profit.
+- USB hubs achieved a gross margin of 41.26%.
+- Desks achieved a comparatively lower gross margin of 15.00%.
+
+These findings demonstrate why product revenue and gross margin should be evaluated together.
+
+---
+
+## Business Recommendations
+
+| Focus Area | Recommendation |
+|---|---|
+| Pricing and Procurement | Review Electronics pricing, supplier costs and discount strategies. |
+| Product Portfolio | Evaluate higher-margin products and their potential contribution to profitability. |
+| Cost Management | Investigate salary expenditure alongside workforce productivity. |
+| Budget Planning | Recalibrate departmental budgets using historical performance and realistic assumptions. |
+| Performance Monitoring | Track revenue growth alongside gross margin, operating margin and budget variances. |
 
 These recommendations represent analytical opportunities rather than implemented or verified business outcomes.
 
-Data Quality and Validation
+---
 
-The project passed all 19 implemented data validation checks, including:
+## Data Quality and Validation
 
-* Missing value detection
-* Duplicate record detection
-* Transaction and dimension key uniqueness
-* Referential integrity
-* Transaction date validation
-* Discount and quantity validation
-* Financial value validation
-* Revenue and COGS reconciliation
+**19 out of 19 implemented validation checks passed.**
 
-SQL Analytical Techniques
+Validation procedures included:
 
-* Common Table Expressions (CTEs)
-* Window functions using LAG
-* Conditional aggregation
-* Relational joins
-* Financial ratio calculations
-* Year-on-year growth analysis
-* Budget variance analysis
-* Departmental and product profitability analysis
+- Missing value detection
+- Duplicate record detection
+- Transaction and dimension key uniqueness
+- Referential integrity
+- Transaction date validation
+- Discount and quantity validation
+- Non-negative financial value checks
+- Revenue reconciliation
+- Cost of goods sold reconciliation
 
-Repository Structure
+[View Validation Results](reports/validation_checks.csv)
 
+## SQL Analytical Techniques
+
+- Common Table Expressions (CTEs)
+- Window functions using LAG
+- Conditional aggregation
+- Relational joins
+- Financial ratio calculations
+- Year-on-year growth analysis
+- Budget variance analysis
+- Departmental and product profitability analysis
+
+[View Financial Analysis SQL](sql/financial_analysis.sql)
+
+[View Financial Data Model](sql/financial_model.sql)
+
+---
+
+## Repository Structure
+
+```text
 financial-performance-analysis/
+│
 ├── data/
 │   ├── raw/
 │   └── processed/
+│
 ├── python/
 │   ├── generate_data.py
 │   ├── validate_data.py
 │   ├── build_database.py
 │   └── run_analysis.py
+│
 ├── sql/
 │   ├── financial_model.sql
 │   └── financial_analysis.sql
+│
 ├── reports/
+│   ├── annual_financial_performance.csv
+│   ├── budget_variance.csv
+│   ├── data_quality_report.csv
+│   ├── department_profitability.csv
+│   ├── expense_drivers.csv
+│   ├── product_profitability.csv
+│   ├── validation_checks.csv
+│   └── year_on_year_growth.csv
+│
 ├── Tableau/
+│   └── Apex_Retail_Financial_Dashboard.twbx
+│
 ├── requirements.txt
 ├── .gitignore
 └── README.md
+```
 
-How to Reproduce the Analysis
+---
 
-1. Clone the Repository
+## How to Reproduce the Analysis
 
+### 1. Clone the Repository
+
+```bash
 git clone https://github.com/imnaveenks/financial-performance-analysis.git
 cd financial-performance-analysis
+```
 
-2. Set Up the Python Environment
+### 2. Set Up the Python Environment
 
-Python 3.12 was used for project development.
+Python 3.12 was used during project development.
 
+```bash
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+```
 
-3. Execute the Analytics Pipeline
+### 3. Execute the Analytics Pipeline
 
+```bash
 python python/generate_data.py
 python python/validate_data.py
 python python/build_database.py
 python python/run_analysis.py
+```
 
-The pipeline generates synthetic datasets, performs data validation, builds the SQLite database and produces financial analysis reports.
+The pipeline generates synthetic datasets, validates data quality, builds the SQLite database and produces financial analysis reports.
 
-4. Explore the Dashboard
+### 4. Explore the Dashboard
 
-Open Tableau/Apex_Retail_Financial_Dashboard.twbx using a compatible version of Tableau Desktop or Tableau Public.
+Download and open the packaged Tableau workbook using a compatible version of Tableau.
 
-Alternatively, access the published interactive dashboard through the Tableau Public link provided above.
+[Download Tableau Workbook](Tableau/Apex_Retail_Financial_Dashboard.twbx)
 
-The SQLite database is excluded from version control because it can be regenerated using the provided Python scripts.
+Alternatively, explore the interactive dashboard online.
 
-Project Limitations
+[Open Tableau Public Dashboard](https://public.tableau.com/app/profile/naveen.ks/viz/FinancialPerformanceProfitabilityAnalysis_17962308011650/ExecutiveFinancialDashboard)
 
-This project uses synthetic data and does not represent the actual financial performance of any existing retail organisation.
+The generated SQLite database is excluded from version control and can be rebuilt using the provided Python scripts.
 
-The simulation incorporates predefined assumptions relating to demand growth, seasonal demand, pricing, unit costs, budget growth and operating expense inflation. Consequently, the observed financial trends are influenced by these assumptions.
+---
 
-Departmental budgets are illustrative targets rather than independently validated forecasts.
+## Project Limitations
 
-Product profitability is measured at gross profit level without allocating departmental operating expenses to individual products.
+- This project uses synthetic data and does not represent the actual financial performance of an existing retail organisation.
+- Financial trends are influenced by predefined assumptions relating to demand growth, seasonal demand, pricing, unit costs, budget growth and operating expense inflation.
+- Departmental budgets are illustrative targets rather than independently validated forecasts.
+- Product profitability is measured at gross profit level without allocating departmental operating expenses to individual products.
+- Reproduction on a separate computer has not yet been independently tested.
 
-Author
+---
+
+## Author
 
 Naveen KS
 
-Master of Science in Analytics — University of Western Australia
+Master of Science in Analytics  
+University of Western Australia
+
+[Portfolio Website](https://imnaveenks.com/) | [GitHub Profile](https://github.com/imnaveenks)
+
+---
+
+*Independent analytics portfolio project demonstrating financial analysis, SQL, Python, data validation and business intelligence capabilities.
 
 Portfolio Website | GitHub
