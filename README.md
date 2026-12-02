@@ -18,6 +18,8 @@ The project investigates whether revenue growth translates into sustainable prof
 
 ## Executive Dashboard
 
+![Executive Financial Dashboard](Tableau/financial_dashboard.png)
+
 **[View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/naveen.ks/viz/FinancialPerformanceProfitabilityAnalysis_17962308011650/ExecutiveFinancialDashboard)**
 
 | Key Performance Indicator | 2023–2025 |
