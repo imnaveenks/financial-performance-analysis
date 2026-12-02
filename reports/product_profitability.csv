@@ -1,0 +1,21 @@
+product_name,department,units_sold,revenue,gross_profit,gross_margin_pct
+Laptop,Electronics,3544,4265518.08,888901.2,20.84
+Monitor,Electronics,3939,1385859.12,423482.64,30.56
+Office Chair,Furniture,3615,1009480.3,402774.85,39.9
+Vacuum Cleaner,Home Appliances,3578,1075641.94,322794.96,30.01
+Microwave,Home Appliances,3887,701911.56,275702.01,39.28
+Cabinet,Furniture,3745,1204680.58,248994.03,20.67
+Desk,Furniture,3649,1645406.84,246854.61,15.0
+Air Fryer,Home Appliances,3506,562391.12,181744.7,32.32
+Bookshelf,Furniture,3374,739364.52,152760.88,20.66
+Coffee Machine,Home Appliances,3441,864710.46,144061.83,16.66
+Headphones,Electronics,3666,552191.77,127632.31,23.11
+Ink Cartridge,Office Supplies,3730,243432.12,88898.22,36.52
+Laptop Bag,Accessories,3805,284983.75,76317.55,26.78
+USB Hub,Accessories,3581,162051.0,66868.02,41.26
+Keyboard,Electronics,3488,313604.01,56747.69,18.1
+Mouse,Accessories,3906,215075.84,41219.78,19.17
+Stationery Set,Office Supplies,3944,98812.24,29871.12,30.23
+Charging Cable,Accessories,3832,76619.01,18870.77,24.63
+Printer Paper,Office Supplies,3732,56229.14,10997.3,19.56
+Notebook,Office Supplies,3622,43563.36,10675.6,24.51

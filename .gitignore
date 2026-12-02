@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.DS_Store
+.env
+
+# Tableau temporary files
+*.twbr
+.~*
+
+# Generated database
+*.db

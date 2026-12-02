@@ -1,0 +1,21 @@
+product_id,product_name,department,base_price,base_cost
+P001,Laptop,Electronics,1200,832.19
+P002,Monitor,Electronics,350,213.4
+P003,Keyboard,Electronics,90,64.32
+P004,Headphones,Electronics,150,101.15
+P005,Office Chair,Furniture,280,146.59
+P006,Desk,Furniture,450,334.76
+P007,Bookshelf,Furniture,220,151.86
+P008,Cabinet,Furniture,320,222.89
+P009,Microwave,Home Appliances,180,95.77
+P010,Vacuum Cleaner,Home Appliances,300,183.78
+P011,Air Fryer,Home Appliances,160,94.83
+P012,Coffee Machine,Home Appliances,250,182.92
+P013,Notebook,Office Supplies,12,7.93
+P014,Printer Paper,Office Supplies,15,10.59
+P015,Stationery Set,Office Supplies,25,15.27
+P016,Ink Cartridge,Office Supplies,65,36.19
+P017,Laptop Bag,Accessories,75,47.9
+P018,USB Hub,Accessories,45,23.22
+P019,Mouse,Accessories,55,38.88
+P020,Charging Cable,Accessories,20,13.16

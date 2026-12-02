@@ -1,0 +1,6 @@
+dataset,rows,columns,missing_values,duplicate_rows
+sales,50000,10,0,0
+products,20,5,0,0
+regions,5,2,0,0
+budgets,180,5,0,0
+operating_expenses,900,4,0,0

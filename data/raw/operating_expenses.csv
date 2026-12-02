@@ -1,0 +1,901 @@
+month,department,expense_category,actual_expense
+2023-01-01,Electronics,Salaries,38722.36
+2023-01-01,Electronics,Rent,15583.69
+2023-01-01,Electronics,Marketing,11873.47
+2023-01-01,Electronics,Logistics,7716.43
+2023-01-01,Electronics,Utilities,4287.78
+2023-01-01,Furniture,Salaries,12905.21
+2023-01-01,Furniture,Rent,5834.62
+2023-01-01,Furniture,Marketing,3859.72
+2023-01-01,Furniture,Logistics,3080.13
+2023-01-01,Furniture,Utilities,1390.92
+2023-01-01,Home Appliances,Salaries,11705.43
+2023-01-01,Home Appliances,Rent,4680.58
+2023-01-01,Home Appliances,Marketing,3633.96
+2023-01-01,Home Appliances,Logistics,2518.23
+2023-01-01,Home Appliances,Utilities,1129.41
+2023-01-01,Office Supplies,Salaries,1467.45
+2023-01-01,Office Supplies,Rent,523.34
+2023-01-01,Office Supplies,Marketing,436.31
+2023-01-01,Office Supplies,Logistics,246.54
+2023-01-01,Office Supplies,Utilities,138.29
+2023-01-01,Accessories,Salaries,2573.85
+2023-01-01,Accessories,Rent,1183.8
+2023-01-01,Accessories,Marketing,739.26
+2023-01-01,Accessories,Logistics,550.42
+2023-01-01,Accessories,Utilities,306.71
+2023-02-01,Electronics,Salaries,40900.41
+2023-02-01,Electronics,Rent,15472.15
+2023-02-01,Electronics,Marketing,13115.26
+2023-02-01,Electronics,Logistics,8551.48
+2023-02-01,Electronics,Utilities,3565.05
+2023-02-01,Furniture,Salaries,12252.01
+2023-02-01,Furniture,Rent,5047.8
+2023-02-01,Furniture,Marketing,4009.37
+2023-02-01,Furniture,Logistics,2607.58
+2023-02-01,Furniture,Utilities,1238.18
+2023-02-01,Home Appliances,Salaries,11661.72
+2023-02-01,Home Appliances,Rent,4332.85
+2023-02-01,Home Appliances,Marketing,3776.88
+2023-02-01,Home Appliances,Logistics,2459.41
+2023-02-01,Home Appliances,Utilities,1165.88
+2023-02-01,Office Supplies,Salaries,1318.42
+2023-02-01,Office Supplies,Rent,519.84
+2023-02-01,Office Supplies,Marketing,376.88
+2023-02-01,Office Supplies,Logistics,264.44
+2023-02-01,Office Supplies,Utilities,123.9
+2023-02-01,Accessories,Salaries,2756.1
+2023-02-01,Accessories,Rent,1230.54
+2023-02-01,Accessories,Marketing,894.1
+2023-02-01,Accessories,Logistics,613.4
+2023-02-01,Accessories,Utilities,261.29
+2023-03-01,Electronics,Salaries,39773.91
+2023-03-01,Electronics,Rent,17148.45
+2023-03-01,Electronics,Marketing,11683.32
+2023-03-01,Electronics,Logistics,7383.41
+2023-03-01,Electronics,Utilities,4070.91
+2023-03-01,Furniture,Salaries,15382.98
+2023-03-01,Furniture,Rent,5897.55
+2023-03-01,Furniture,Marketing,3946.17
+2023-03-01,Furniture,Logistics,2629.94
+2023-03-01,Furniture,Utilities,1226.49
+2023-03-01,Home Appliances,Salaries,12530.22
+2023-03-01,Home Appliances,Rent,4255.19
+2023-03-01,Home Appliances,Marketing,3591.85
+2023-03-01,Home Appliances,Logistics,2610.65
+2023-03-01,Home Appliances,Utilities,1234.84
+2023-03-01,Office Supplies,Salaries,1411.69
+2023-03-01,Office Supplies,Rent,504.12
+2023-03-01,Office Supplies,Marketing,374.51
+2023-03-01,Office Supplies,Logistics,277.66
+2023-03-01,Office Supplies,Utilities,154.05
+2023-03-01,Accessories,Salaries,2654.3
+2023-03-01,Accessories,Rent,1088.08
+2023-03-01,Accessories,Marketing,799.42
+2023-03-01,Accessories,Logistics,522.16
+2023-03-01,Accessories,Utilities,254.69
+2023-04-01,Electronics,Salaries,41455.75
+2023-04-01,Electronics,Rent,14389.7
+2023-04-01,Electronics,Marketing,12120.5
+2023-04-01,Electronics,Logistics,7851.91
+2023-04-01,Electronics,Utilities,3751.16
+2023-04-01,Furniture,Salaries,14010.08
+2023-04-01,Furniture,Rent,5435.08
+2023-04-01,Furniture,Marketing,3669.27
+2023-04-01,Furniture,Logistics,2829.49
+2023-04-01,Furniture,Utilities,1315.05
+2023-04-01,Home Appliances,Salaries,12209.81
+2023-04-01,Home Appliances,Rent,5160.01
+2023-04-01,Home Appliances,Marketing,3216.32
+2023-04-01,Home Appliances,Logistics,2456.22
+2023-04-01,Home Appliances,Utilities,1121.7
+2023-04-01,Office Supplies,Salaries,1356.96
+2023-04-01,Office Supplies,Rent,505.62
+2023-04-01,Office Supplies,Marketing,444.85
+2023-04-01,Office Supplies,Logistics,246.12
+2023-04-01,Office Supplies,Utilities,128.78
+2023-04-01,Accessories,Salaries,2886.73
+2023-04-01,Accessories,Rent,1156.05
+2023-04-01,Accessories,Marketing,896.07
+2023-04-01,Accessories,Logistics,606.86
+2023-04-01,Accessories,Utilities,259.29
+2023-05-01,Electronics,Salaries,44843.57
+2023-05-01,Electronics,Rent,17512.93
+2023-05-01,Electronics,Marketing,12728.92
+2023-05-01,Electronics,Logistics,7490.86
+2023-05-01,Electronics,Utilities,4286.12
+2023-05-01,Furniture,Salaries,14768.0
+2023-05-01,Furniture,Rent,5813.34
+2023-05-01,Furniture,Marketing,3859.51
+2023-05-01,Furniture,Logistics,2741.63
+2023-05-01,Furniture,Utilities,1424.63
+2023-05-01,Home Appliances,Salaries,10827.24
+2023-05-01,Home Appliances,Rent,5020.33
+2023-05-01,Home Appliances,Marketing,3217.3
+2023-05-01,Home Appliances,Logistics,2378.16
+2023-05-01,Home Appliances,Utilities,1214.97
+2023-05-01,Office Supplies,Salaries,1456.89
+2023-05-01,Office Supplies,Rent,619.58
+2023-05-01,Office Supplies,Marketing,412.71
+2023-05-01,Office Supplies,Logistics,273.12
+2023-05-01,Office Supplies,Utilities,133.53
+2023-05-01,Accessories,Salaries,2872.32
+2023-05-01,Accessories,Rent,1181.84
+2023-05-01,Accessories,Marketing,892.74
+2023-05-01,Accessories,Logistics,495.32
+2023-05-01,Accessories,Utilities,254.93
+2023-06-01,Electronics,Salaries,41687.49
+2023-06-01,Electronics,Rent,15867.42
+2023-06-01,Electronics,Marketing,12737.15
+2023-06-01,Electronics,Logistics,8496.59
+2023-06-01,Electronics,Utilities,4159.53
+2023-06-01,Furniture,Salaries,12284.03
+2023-06-01,Furniture,Rent,5655.02
+2023-06-01,Furniture,Marketing,4377.89
+2023-06-01,Furniture,Logistics,2605.86
+2023-06-01,Furniture,Utilities,1321.76
+2023-06-01,Home Appliances,Salaries,13211.91
+2023-06-01,Home Appliances,Rent,4507.05
+2023-06-01,Home Appliances,Marketing,3893.42
+2023-06-01,Home Appliances,Logistics,2173.48
+2023-06-01,Home Appliances,Utilities,1322.24
+2023-06-01,Office Supplies,Salaries,1539.54
+2023-06-01,Office Supplies,Rent,553.61
+2023-06-01,Office Supplies,Marketing,384.85
+2023-06-01,Office Supplies,Logistics,272.83
+2023-06-01,Office Supplies,Utilities,145.88
+2023-06-01,Accessories,Salaries,2698.63
+2023-06-01,Accessories,Rent,1005.55
+2023-06-01,Accessories,Marketing,880.49
+2023-06-01,Accessories,Logistics,522.82
+2023-06-01,Accessories,Utilities,259.16
+2023-07-01,Electronics,Salaries,38552.64
+2023-07-01,Electronics,Rent,16758.76
+2023-07-01,Electronics,Marketing,11902.72
+2023-07-01,Electronics,Logistics,8665.14
+2023-07-01,Electronics,Utilities,4083.51
+2023-07-01,Furniture,Salaries,12640.28
+2023-07-01,Furniture,Rent,5803.06
+2023-07-01,Furniture,Marketing,4351.91
+2023-07-01,Furniture,Logistics,3057.07
+2023-07-01,Furniture,Utilities,1411.61
+2023-07-01,Home Appliances,Salaries,13423.2
+2023-07-01,Home Appliances,Rent,4438.88
+2023-07-01,Home Appliances,Marketing,3477.5
+2023-07-01,Home Appliances,Logistics,2488.22
+2023-07-01,Home Appliances,Utilities,1075.36
+2023-07-01,Office Supplies,Salaries,1305.02
+2023-07-01,Office Supplies,Rent,559.78
+2023-07-01,Office Supplies,Marketing,463.37
+2023-07-01,Office Supplies,Logistics,308.45
+2023-07-01,Office Supplies,Utilities,134.21
+2023-07-01,Accessories,Salaries,2603.71
+2023-07-01,Accessories,Rent,1160.67
+2023-07-01,Accessories,Marketing,913.82
+2023-07-01,Accessories,Logistics,540.71
+2023-07-01,Accessories,Utilities,287.91
+2023-08-01,Electronics,Salaries,36302.8
+2023-08-01,Electronics,Rent,14386.06
+2023-08-01,Electronics,Marketing,10978.64
+2023-08-01,Electronics,Logistics,8056.43
+2023-08-01,Electronics,Utilities,3814.85
+2023-08-01,Furniture,Salaries,14134.32
+2023-08-01,Furniture,Rent,5542.26
+2023-08-01,Furniture,Marketing,4534.25
+2023-08-01,Furniture,Logistics,2845.65
+2023-08-01,Furniture,Utilities,1413.57
+2023-08-01,Home Appliances,Salaries,11661.72
+2023-08-01,Home Appliances,Rent,4696.28
+2023-08-01,Home Appliances,Marketing,3408.78
+2023-08-01,Home Appliances,Logistics,2314.45
+2023-08-01,Home Appliances,Utilities,1299.92
+2023-08-01,Office Supplies,Salaries,1363.98
+2023-08-01,Office Supplies,Rent,514.03
+2023-08-01,Office Supplies,Marketing,367.24
+2023-08-01,Office Supplies,Logistics,247.78
+2023-08-01,Office Supplies,Utilities,142.04
+2023-08-01,Accessories,Salaries,2561.32
+2023-08-01,Accessories,Rent,1186.46
+2023-08-01,Accessories,Marketing,797.05
+2023-08-01,Accessories,Logistics,502.53
+2023-08-01,Accessories,Utilities,270.82
+2023-09-01,Electronics,Salaries,38589.39
+2023-09-01,Electronics,Rent,17556.62
+2023-09-01,Electronics,Marketing,13531.02
+2023-09-01,Electronics,Logistics,7137.53
+2023-09-01,Electronics,Utilities,4551.51
+2023-09-01,Furniture,Salaries,15003.11
+2023-09-01,Furniture,Rent,5221.19
+2023-09-01,Furniture,Marketing,3655.43
+2023-09-01,Furniture,Logistics,2624.71
+2023-09-01,Furniture,Utilities,1489.93
+2023-09-01,Home Appliances,Salaries,13410.24
+2023-09-01,Home Appliances,Rent,4809.41
+2023-09-01,Home Appliances,Marketing,3626.4
+2023-09-01,Home Appliances,Logistics,2284.25
+2023-09-01,Home Appliances,Utilities,1279.82
+2023-09-01,Office Supplies,Salaries,1526.82
+2023-09-01,Office Supplies,Rent,518.98
+2023-09-01,Office Supplies,Marketing,454.4
+2023-09-01,Office Supplies,Logistics,271.94
+2023-09-01,Office Supplies,Utilities,148.34
+2023-09-01,Accessories,Salaries,3091.94
+2023-09-01,Accessories,Rent,1059.93
+2023-09-01,Accessories,Marketing,907.98
+2023-09-01,Accessories,Logistics,563.06
+2023-09-01,Accessories,Utilities,283.15
+2023-10-01,Electronics,Salaries,45241.89
+2023-10-01,Electronics,Rent,17638.42
+2023-10-01,Electronics,Marketing,12604.85
+2023-10-01,Electronics,Logistics,8922.08
+2023-10-01,Electronics,Utilities,4040.13
+2023-10-01,Furniture,Salaries,12596.62
+2023-10-01,Furniture,Rent,4960.89
+2023-10-01,Furniture,Marketing,3683.07
+2023-10-01,Furniture,Logistics,3028.91
+2023-10-01,Furniture,Utilities,1427.69
+2023-10-01,Home Appliances,Salaries,10976.42
+2023-10-01,Home Appliances,Rent,4598.59
+2023-10-01,Home Appliances,Marketing,3403.81
+2023-10-01,Home Appliances,Logistics,2391.44
+2023-10-01,Home Appliances,Utilities,1252.88
+2023-10-01,Office Supplies,Salaries,1469.9
+2023-10-01,Office Supplies,Rent,510.04
+2023-10-01,Office Supplies,Marketing,379.27
+2023-10-01,Office Supplies,Logistics,263.03
+2023-10-01,Office Supplies,Utilities,129.38
+2023-10-01,Accessories,Salaries,3068.91
+2023-10-01,Accessories,Rent,1183.73
+2023-10-01,Accessories,Marketing,902.41
+2023-10-01,Accessories,Logistics,486.64
+2023-10-01,Accessories,Utilities,305.76
+2023-11-01,Electronics,Salaries,60105.31
+2023-11-01,Electronics,Rent,24247.73
+2023-11-01,Electronics,Marketing,17289.23
+2023-11-01,Electronics,Logistics,11368.98
+2023-11-01,Electronics,Utilities,5636.83
+2023-11-01,Furniture,Salaries,18454.29
+2023-11-01,Furniture,Rent,7552.02
+2023-11-01,Furniture,Marketing,5526.01
+2023-11-01,Furniture,Logistics,4008.68
+2023-11-01,Furniture,Utilities,1916.75
+2023-11-01,Home Appliances,Salaries,19094.55
+2023-11-01,Home Appliances,Rent,7788.94
+2023-11-01,Home Appliances,Marketing,5662.97
+2023-11-01,Home Appliances,Logistics,3690.07
+2023-11-01,Home Appliances,Utilities,1758.06
+2023-11-01,Office Supplies,Salaries,2218.46
+2023-11-01,Office Supplies,Rent,780.5
+2023-11-01,Office Supplies,Marketing,548.55
+2023-11-01,Office Supplies,Logistics,371.0
+2023-11-01,Office Supplies,Utilities,195.95
+2023-11-01,Accessories,Salaries,3741.69
+2023-11-01,Accessories,Rent,1659.57
+2023-11-01,Accessories,Marketing,1310.08
+2023-11-01,Accessories,Logistics,822.63
+2023-11-01,Accessories,Utilities,383.43
+2023-12-01,Electronics,Salaries,57199.92
+2023-12-01,Electronics,Rent,23927.69
+2023-12-01,Electronics,Marketing,17858.92
+2023-12-01,Electronics,Logistics,13585.27
+2023-12-01,Electronics,Utilities,5705.97
+2023-12-01,Furniture,Salaries,21021.05
+2023-12-01,Furniture,Rent,8542.75
+2023-12-01,Furniture,Marketing,5479.08
+2023-12-01,Furniture,Logistics,4309.69
+2023-12-01,Furniture,Utilities,2128.02
+2023-12-01,Home Appliances,Salaries,17677.23
+2023-12-01,Home Appliances,Rent,7011.22
+2023-12-01,Home Appliances,Marketing,5454.08
+2023-12-01,Home Appliances,Logistics,3323.49
+2023-12-01,Home Appliances,Utilities,1843.18
+2023-12-01,Office Supplies,Salaries,2280.74
+2023-12-01,Office Supplies,Rent,913.51
+2023-12-01,Office Supplies,Marketing,551.38
+2023-12-01,Office Supplies,Logistics,440.46
+2023-12-01,Office Supplies,Utilities,204.66
+2023-12-01,Accessories,Salaries,3930.03
+2023-12-01,Accessories,Rent,1713.6
+2023-12-01,Accessories,Marketing,1341.86
+2023-12-01,Accessories,Logistics,860.68
+2023-12-01,Accessories,Utilities,431.6
+2024-01-01,Electronics,Salaries,50489.61
+2024-01-01,Electronics,Rent,17772.45
+2024-01-01,Electronics,Marketing,15709.15
+2024-01-01,Electronics,Logistics,9686.68
+2024-01-01,Electronics,Utilities,4378.2
+2024-01-01,Furniture,Salaries,14422.51
+2024-01-01,Furniture,Rent,6839.14
+2024-01-01,Furniture,Marketing,4521.73
+2024-01-01,Furniture,Logistics,3580.64
+2024-01-01,Furniture,Utilities,1695.8
+2024-01-01,Home Appliances,Salaries,15496.07
+2024-01-01,Home Appliances,Rent,5497.81
+2024-01-01,Home Appliances,Marketing,4216.12
+2024-01-01,Home Appliances,Logistics,2587.68
+2024-01-01,Home Appliances,Utilities,1343.66
+2024-01-01,Office Supplies,Salaries,1690.9
+2024-01-01,Office Supplies,Rent,679.21
+2024-01-01,Office Supplies,Marketing,486.14
+2024-01-01,Office Supplies,Logistics,311.29
+2024-01-01,Office Supplies,Utilities,157.08
+2024-01-01,Accessories,Salaries,2867.0
+2024-01-01,Accessories,Rent,1225.89
+2024-01-01,Accessories,Marketing,929.65
+2024-01-01,Accessories,Logistics,660.81
+2024-01-01,Accessories,Utilities,344.64
+2024-02-01,Electronics,Salaries,41650.12
+2024-02-01,Electronics,Rent,19181.0
+2024-02-01,Electronics,Marketing,12655.33
+2024-02-01,Electronics,Logistics,9248.56
+2024-02-01,Electronics,Utilities,4902.66
+2024-02-01,Furniture,Salaries,14248.06
+2024-02-01,Furniture,Rent,5944.68
+2024-02-01,Furniture,Marketing,5104.88
+2024-02-01,Furniture,Logistics,3077.51
+2024-02-01,Furniture,Utilities,1484.37
+2024-02-01,Home Appliances,Salaries,13795.95
+2024-02-01,Home Appliances,Rent,5786.43
+2024-02-01,Home Appliances,Marketing,3856.37
+2024-02-01,Home Appliances,Logistics,2706.73
+2024-02-01,Home Appliances,Utilities,1243.59
+2024-02-01,Office Supplies,Salaries,1523.77
+2024-02-01,Office Supplies,Rent,639.22
+2024-02-01,Office Supplies,Marketing,536.68
+2024-02-01,Office Supplies,Logistics,335.84
+2024-02-01,Office Supplies,Utilities,163.88
+2024-02-01,Accessories,Salaries,3403.06
+2024-02-01,Accessories,Rent,1398.62
+2024-02-01,Accessories,Marketing,969.22
+2024-02-01,Accessories,Logistics,569.85
+2024-02-01,Accessories,Utilities,291.19
+2024-03-01,Electronics,Salaries,49060.96
+2024-03-01,Electronics,Rent,19885.57
+2024-03-01,Electronics,Marketing,15561.83
+2024-03-01,Electronics,Logistics,8656.61
+2024-03-01,Electronics,Utilities,4337.14
+2024-03-01,Furniture,Salaries,14399.74
+2024-03-01,Furniture,Rent,5800.37
+2024-03-01,Furniture,Marketing,4968.89
+2024-03-01,Furniture,Logistics,3084.47
+2024-03-01,Furniture,Utilities,1553.28
+2024-03-01,Home Appliances,Salaries,15162.92
+2024-03-01,Home Appliances,Rent,5006.6
+2024-03-01,Home Appliances,Marketing,3689.06
+2024-03-01,Home Appliances,Logistics,2964.91
+2024-03-01,Home Appliances,Utilities,1524.67
+2024-03-01,Office Supplies,Salaries,1625.78
+2024-03-01,Office Supplies,Rent,578.76
+2024-03-01,Office Supplies,Marketing,512.37
+2024-03-01,Office Supplies,Logistics,358.67
+2024-03-01,Office Supplies,Utilities,143.55
+2024-03-01,Accessories,Salaries,3091.82
+2024-03-01,Accessories,Rent,1228.59
+2024-03-01,Accessories,Marketing,1028.63
+2024-03-01,Accessories,Logistics,688.14
+2024-03-01,Accessories,Utilities,290.69
+2024-04-01,Electronics,Salaries,43218.73
+2024-04-01,Electronics,Rent,17412.99
+2024-04-01,Electronics,Marketing,15285.64
+2024-04-01,Electronics,Logistics,9255.17
+2024-04-01,Electronics,Utilities,4547.93
+2024-04-01,Furniture,Salaries,17135.42
+2024-04-01,Furniture,Rent,6560.25
+2024-04-01,Furniture,Marketing,4650.01
+2024-04-01,Furniture,Logistics,3366.87
+2024-04-01,Furniture,Utilities,1560.42
+2024-04-01,Home Appliances,Salaries,12438.5
+2024-04-01,Home Appliances,Rent,4975.3
+2024-04-01,Home Appliances,Marketing,4070.94
+2024-04-01,Home Appliances,Logistics,3029.63
+2024-04-01,Home Appliances,Utilities,1373.02
+2024-04-01,Office Supplies,Salaries,1423.92
+2024-04-01,Office Supplies,Rent,657.94
+2024-04-01,Office Supplies,Marketing,450.57
+2024-04-01,Office Supplies,Logistics,339.85
+2024-04-01,Office Supplies,Utilities,166.22
+2024-04-01,Accessories,Salaries,3048.4
+2024-04-01,Accessories,Rent,1164.85
+2024-04-01,Accessories,Marketing,883.03
+2024-04-01,Accessories,Logistics,594.08
+2024-04-01,Accessories,Utilities,303.95
+2024-05-01,Electronics,Salaries,45685.7
+2024-05-01,Electronics,Rent,21071.14
+2024-05-01,Electronics,Marketing,14056.71
+2024-05-01,Electronics,Logistics,9826.38
+2024-05-01,Electronics,Utilities,4757.73
+2024-05-01,Furniture,Salaries,17438.78
+2024-05-01,Furniture,Rent,6105.09
+2024-05-01,Furniture,Marketing,4443.08
+2024-05-01,Furniture,Logistics,3272.14
+2024-05-01,Furniture,Utilities,1474.41
+2024-05-01,Home Appliances,Salaries,14623.81
+2024-05-01,Home Appliances,Rent,5417.76
+2024-05-01,Home Appliances,Marketing,4632.68
+2024-05-01,Home Appliances,Logistics,2890.58
+2024-05-01,Home Appliances,Utilities,1474.31
+2024-05-01,Office Supplies,Salaries,1571.2
+2024-05-01,Office Supplies,Rent,593.91
+2024-05-01,Office Supplies,Marketing,497.16
+2024-05-01,Office Supplies,Logistics,290.35
+2024-05-01,Office Supplies,Utilities,146.07
+2024-05-01,Accessories,Salaries,3541.14
+2024-05-01,Accessories,Rent,1262.88
+2024-05-01,Accessories,Marketing,1000.08
+2024-05-01,Accessories,Logistics,656.6
+2024-05-01,Accessories,Utilities,321.23
+2024-06-01,Electronics,Salaries,50524.88
+2024-06-01,Electronics,Rent,20492.9
+2024-06-01,Electronics,Marketing,15901.46
+2024-06-01,Electronics,Logistics,10459.08
+2024-06-01,Electronics,Utilities,5048.24
+2024-06-01,Furniture,Salaries,17163.98
+2024-06-01,Furniture,Rent,6841.65
+2024-06-01,Furniture,Marketing,4577.63
+2024-06-01,Furniture,Logistics,3243.58
+2024-06-01,Furniture,Utilities,1530.07
+2024-06-01,Home Appliances,Salaries,15372.15
+2024-06-01,Home Appliances,Rent,6264.2
+2024-06-01,Home Appliances,Marketing,4546.05
+2024-06-01,Home Appliances,Logistics,3076.01
+2024-06-01,Home Appliances,Utilities,1505.76
+2024-06-01,Office Supplies,Salaries,1605.59
+2024-06-01,Office Supplies,Rent,682.01
+2024-06-01,Office Supplies,Marketing,534.8
+2024-06-01,Office Supplies,Logistics,287.64
+2024-06-01,Office Supplies,Utilities,141.99
+2024-06-01,Accessories,Salaries,3393.81
+2024-06-01,Accessories,Rent,1333.03
+2024-06-01,Accessories,Marketing,978.83
+2024-06-01,Accessories,Logistics,639.15
+2024-06-01,Accessories,Utilities,308.68
+2024-07-01,Electronics,Salaries,44214.19
+2024-07-01,Electronics,Rent,17927.03
+2024-07-01,Electronics,Marketing,14647.64
+2024-07-01,Electronics,Logistics,9895.41
+2024-07-01,Electronics,Utilities,4693.21
+2024-07-01,Furniture,Salaries,14304.28
+2024-07-01,Furniture,Rent,6109.61
+2024-07-01,Furniture,Marketing,4425.17
+2024-07-01,Furniture,Logistics,3496.85
+2024-07-01,Furniture,Utilities,1569.62
+2024-07-01,Home Appliances,Salaries,14833.56
+2024-07-01,Home Appliances,Rent,5700.63
+2024-07-01,Home Appliances,Marketing,4677.74
+2024-07-01,Home Appliances,Logistics,2714.12
+2024-07-01,Home Appliances,Utilities,1393.53
+2024-07-01,Office Supplies,Salaries,1556.62
+2024-07-01,Office Supplies,Rent,663.6
+2024-07-01,Office Supplies,Marketing,481.61
+2024-07-01,Office Supplies,Logistics,347.3
+2024-07-01,Office Supplies,Utilities,146.52
+2024-07-01,Accessories,Salaries,2870.11
+2024-07-01,Accessories,Rent,1284.86
+2024-07-01,Accessories,Marketing,969.68
+2024-07-01,Accessories,Logistics,695.63
+2024-07-01,Accessories,Utilities,301.54
+2024-08-01,Electronics,Salaries,43837.74
+2024-08-01,Electronics,Rent,18921.47
+2024-08-01,Electronics,Marketing,15901.15
+2024-08-01,Electronics,Logistics,8618.24
+2024-08-01,Electronics,Utilities,4675.18
+2024-08-01,Furniture,Salaries,17637.94
+2024-08-01,Furniture,Rent,5934.83
+2024-08-01,Furniture,Marketing,4737.89
+2024-08-01,Furniture,Logistics,3046.79
+2024-08-01,Furniture,Utilities,1624.2
+2024-08-01,Home Appliances,Salaries,14326.76
+2024-08-01,Home Appliances,Rent,5884.56
+2024-08-01,Home Appliances,Marketing,4446.27
+2024-08-01,Home Appliances,Logistics,2524.68
+2024-08-01,Home Appliances,Utilities,1340.27
+2024-08-01,Office Supplies,Salaries,1591.23
+2024-08-01,Office Supplies,Rent,670.16
+2024-08-01,Office Supplies,Marketing,498.51
+2024-08-01,Office Supplies,Logistics,323.56
+2024-08-01,Office Supplies,Utilities,167.25
+2024-08-01,Accessories,Salaries,3249.26
+2024-08-01,Accessories,Rent,1244.14
+2024-08-01,Accessories,Marketing,914.76
+2024-08-01,Accessories,Logistics,636.04
+2024-08-01,Accessories,Utilities,358.91
+2024-09-01,Electronics,Salaries,51308.4
+2024-09-01,Electronics,Rent,19368.52
+2024-09-01,Electronics,Marketing,12555.54
+2024-09-01,Electronics,Logistics,10136.5
+2024-09-01,Electronics,Utilities,4516.34
+2024-09-01,Furniture,Salaries,14523.38
+2024-09-01,Furniture,Rent,7010.57
+2024-09-01,Furniture,Marketing,4753.69
+2024-09-01,Furniture,Logistics,3587.51
+2024-09-01,Furniture,Utilities,1551.51
+2024-09-01,Home Appliances,Salaries,15449.65
+2024-09-01,Home Appliances,Rent,5729.87
+2024-09-01,Home Appliances,Marketing,4030.29
+2024-09-01,Home Appliances,Logistics,3112.52
+2024-09-01,Home Appliances,Utilities,1344.71
+2024-09-01,Office Supplies,Salaries,1750.6
+2024-09-01,Office Supplies,Rent,633.12
+2024-09-01,Office Supplies,Marketing,459.21
+2024-09-01,Office Supplies,Logistics,309.52
+2024-09-01,Office Supplies,Utilities,155.78
+2024-09-01,Accessories,Salaries,3261.06
+2024-09-01,Accessories,Rent,1239.01
+2024-09-01,Accessories,Marketing,882.98
+2024-09-01,Accessories,Logistics,659.55
+2024-09-01,Accessories,Utilities,289.91
+2024-10-01,Electronics,Salaries,48897.93
+2024-10-01,Electronics,Rent,18128.57
+2024-10-01,Electronics,Marketing,15558.88
+2024-10-01,Electronics,Logistics,9516.86
+2024-10-01,Electronics,Utilities,4923.99
+2024-10-01,Furniture,Salaries,16737.49
+2024-10-01,Furniture,Rent,6877.43
+2024-10-01,Furniture,Marketing,5407.79
+2024-10-01,Furniture,Logistics,3477.24
+2024-10-01,Furniture,Utilities,1570.52
+2024-10-01,Home Appliances,Salaries,13701.29
+2024-10-01,Home Appliances,Rent,5404.56
+2024-10-01,Home Appliances,Marketing,4379.23
+2024-10-01,Home Appliances,Logistics,2525.81
+2024-10-01,Home Appliances,Utilities,1499.37
+2024-10-01,Office Supplies,Salaries,1516.7
+2024-10-01,Office Supplies,Rent,695.22
+2024-10-01,Office Supplies,Marketing,468.78
+2024-10-01,Office Supplies,Logistics,359.42
+2024-10-01,Office Supplies,Utilities,171.79
+2024-10-01,Accessories,Salaries,2904.28
+2024-10-01,Accessories,Rent,1173.26
+2024-10-01,Accessories,Marketing,1063.89
+2024-10-01,Accessories,Logistics,604.23
+2024-10-01,Accessories,Utilities,323.97
+2024-11-01,Electronics,Salaries,65675.53
+2024-11-01,Electronics,Rent,30473.6
+2024-11-01,Electronics,Marketing,20066.27
+2024-11-01,Electronics,Logistics,14886.55
+2024-11-01,Electronics,Utilities,7331.48
+2024-11-01,Furniture,Salaries,26223.85
+2024-11-01,Furniture,Rent,9238.59
+2024-11-01,Furniture,Marketing,6379.16
+2024-11-01,Furniture,Logistics,4558.93
+2024-11-01,Furniture,Utilities,2213.04
+2024-11-01,Home Appliances,Salaries,20987.57
+2024-11-01,Home Appliances,Rent,7755.41
+2024-11-01,Home Appliances,Marketing,5714.11
+2024-11-01,Home Appliances,Logistics,4539.26
+2024-11-01,Home Appliances,Utilities,2310.0
+2024-11-01,Office Supplies,Salaries,2542.93
+2024-11-01,Office Supplies,Rent,989.09
+2024-11-01,Office Supplies,Marketing,677.2
+2024-11-01,Office Supplies,Logistics,513.47
+2024-11-01,Office Supplies,Utilities,229.32
+2024-11-01,Accessories,Salaries,4597.37
+2024-11-01,Accessories,Rent,1872.13
+2024-11-01,Accessories,Marketing,1450.89
+2024-11-01,Accessories,Logistics,852.64
+2024-11-01,Accessories,Utilities,425.9
+2024-12-01,Electronics,Salaries,76917.67
+2024-12-01,Electronics,Rent,30883.52
+2024-12-01,Electronics,Marketing,22023.12
+2024-12-01,Electronics,Logistics,13097.83
+2024-12-01,Electronics,Utilities,6747.82
+2024-12-01,Furniture,Salaries,25896.06
+2024-12-01,Furniture,Rent,10800.92
+2024-12-01,Furniture,Marketing,7725.04
+2024-12-01,Furniture,Logistics,5204.18
+2024-12-01,Furniture,Utilities,2325.45
+2024-12-01,Home Appliances,Salaries,21995.75
+2024-12-01,Home Appliances,Rent,7448.76
+2024-12-01,Home Appliances,Marketing,6289.46
+2024-12-01,Home Appliances,Logistics,3950.46
+2024-12-01,Home Appliances,Utilities,2007.02
+2024-12-01,Office Supplies,Salaries,2537.05
+2024-12-01,Office Supplies,Rent,874.58
+2024-12-01,Office Supplies,Marketing,640.74
+2024-12-01,Office Supplies,Logistics,466.15
+2024-12-01,Office Supplies,Utilities,214.5
+2024-12-01,Accessories,Salaries,4988.48
+2024-12-01,Accessories,Rent,2054.93
+2024-12-01,Accessories,Marketing,1326.63
+2024-12-01,Accessories,Logistics,1013.86
+2024-12-01,Accessories,Utilities,487.11
+2025-01-01,Electronics,Salaries,50035.15
+2025-01-01,Electronics,Rent,22303.5
+2025-01-01,Electronics,Marketing,17968.32
+2025-01-01,Electronics,Logistics,10267.28
+2025-01-01,Electronics,Utilities,5416.7
+2025-01-01,Furniture,Salaries,20137.05
+2025-01-01,Furniture,Rent,8131.46
+2025-01-01,Furniture,Marketing,6038.22
+2025-01-01,Furniture,Logistics,4060.92
+2025-01-01,Furniture,Utilities,2099.38
+2025-01-01,Home Appliances,Salaries,17851.39
+2025-01-01,Home Appliances,Rent,6525.01
+2025-01-01,Home Appliances,Marketing,4932.75
+2025-01-01,Home Appliances,Logistics,3018.74
+2025-01-01,Home Appliances,Utilities,1567.18
+2025-01-01,Office Supplies,Salaries,1731.8
+2025-01-01,Office Supplies,Rent,842.12
+2025-01-01,Office Supplies,Marketing,585.75
+2025-01-01,Office Supplies,Logistics,377.63
+2025-01-01,Office Supplies,Utilities,168.41
+2025-01-01,Accessories,Salaries,4137.07
+2025-01-01,Accessories,Rent,1356.78
+2025-01-01,Accessories,Marketing,989.12
+2025-01-01,Accessories,Logistics,751.17
+2025-01-01,Accessories,Utilities,371.34
+2025-02-01,Electronics,Salaries,55302.6
+2025-02-01,Electronics,Rent,21980.0
+2025-02-01,Electronics,Marketing,17212.65
+2025-02-01,Electronics,Logistics,11937.46
+2025-02-01,Electronics,Utilities,5352.23
+2025-02-01,Furniture,Salaries,19601.15
+2025-02-01,Furniture,Rent,7589.64
+2025-02-01,Furniture,Marketing,5563.34
+2025-02-01,Furniture,Logistics,3392.15
+2025-02-01,Furniture,Utilities,2050.59
+2025-02-01,Home Appliances,Salaries,16707.22
+2025-02-01,Home Appliances,Rent,6296.6
+2025-02-01,Home Appliances,Marketing,4574.06
+2025-02-01,Home Appliances,Logistics,3051.52
+2025-02-01,Home Appliances,Utilities,1467.09
+2025-02-01,Office Supplies,Salaries,2040.71
+2025-02-01,Office Supplies,Rent,788.61
+2025-02-01,Office Supplies,Marketing,558.93
+2025-02-01,Office Supplies,Logistics,409.46
+2025-02-01,Office Supplies,Utilities,205.85
+2025-02-01,Accessories,Salaries,3966.91
+2025-02-01,Accessories,Rent,1663.28
+2025-02-01,Accessories,Marketing,1132.5
+2025-02-01,Accessories,Logistics,805.36
+2025-02-01,Accessories,Utilities,407.97
+2025-03-01,Electronics,Salaries,53704.58
+2025-03-01,Electronics,Rent,24151.92
+2025-03-01,Electronics,Marketing,15831.04
+2025-03-01,Electronics,Logistics,10356.2
+2025-03-01,Electronics,Utilities,6082.08
+2025-03-01,Furniture,Salaries,17115.59
+2025-03-01,Furniture,Rent,6993.2
+2025-03-01,Furniture,Marketing,6015.44
+2025-03-01,Furniture,Logistics,3858.42
+2025-03-01,Furniture,Utilities,1789.09
+2025-03-01,Home Appliances,Salaries,16968.1
+2025-03-01,Home Appliances,Rent,7055.94
+2025-03-01,Home Appliances,Marketing,4913.09
+2025-03-01,Home Appliances,Logistics,3074.41
+2025-03-01,Home Appliances,Utilities,1545.07
+2025-03-01,Office Supplies,Salaries,1658.57
+2025-03-01,Office Supplies,Rent,686.3
+2025-03-01,Office Supplies,Marketing,605.75
+2025-03-01,Office Supplies,Logistics,348.57
+2025-03-01,Office Supplies,Utilities,165.61
+2025-03-01,Accessories,Salaries,3849.88
+2025-03-01,Accessories,Rent,1608.74
+2025-03-01,Accessories,Marketing,1206.92
+2025-03-01,Accessories,Logistics,827.11
+2025-03-01,Accessories,Utilities,347.24
+2025-04-01,Electronics,Salaries,56132.31
+2025-04-01,Electronics,Rent,20832.9
+2025-04-01,Electronics,Marketing,17805.8
+2025-04-01,Electronics,Logistics,11080.25
+2025-04-01,Electronics,Utilities,5889.82
+2025-04-01,Furniture,Salaries,17272.4
+2025-04-01,Furniture,Rent,8136.89
+2025-04-01,Furniture,Marketing,5002.36
+2025-04-01,Furniture,Logistics,3982.53
+2025-04-01,Furniture,Utilities,1962.15
+2025-04-01,Home Appliances,Salaries,17951.02
+2025-04-01,Home Appliances,Rent,6025.04
+2025-04-01,Home Appliances,Marketing,4772.53
+2025-04-01,Home Appliances,Logistics,3179.78
+2025-04-01,Home Appliances,Utilities,1579.02
+2025-04-01,Office Supplies,Salaries,1683.06
+2025-04-01,Office Supplies,Rent,802.08
+2025-04-01,Office Supplies,Marketing,511.84
+2025-04-01,Office Supplies,Logistics,415.99
+2025-04-01,Office Supplies,Utilities,198.88
+2025-04-01,Accessories,Salaries,3709.91
+2025-04-01,Accessories,Rent,1363.74
+2025-04-01,Accessories,Marketing,1128.64
+2025-04-01,Accessories,Logistics,700.13
+2025-04-01,Accessories,Utilities,386.71
+2025-05-01,Electronics,Salaries,59331.53
+2025-05-01,Electronics,Rent,22201.11
+2025-05-01,Electronics,Marketing,15456.25
+2025-05-01,Electronics,Logistics,10992.24
+2025-05-01,Electronics,Utilities,4987.16
+2025-05-01,Furniture,Salaries,17043.83
+2025-05-01,Furniture,Rent,8402.16
+2025-05-01,Furniture,Marketing,5318.67
+2025-05-01,Furniture,Logistics,4112.5
+2025-05-01,Furniture,Utilities,1891.01
+2025-05-01,Home Appliances,Salaries,14748.83
+2025-05-01,Home Appliances,Rent,6982.58
+2025-05-01,Home Appliances,Marketing,4869.07
+2025-05-01,Home Appliances,Logistics,3273.43
+2025-05-01,Home Appliances,Utilities,1664.01
+2025-05-01,Office Supplies,Salaries,1870.79
+2025-05-01,Office Supplies,Rent,813.18
+2025-05-01,Office Supplies,Marketing,615.63
+2025-05-01,Office Supplies,Logistics,331.57
+2025-05-01,Office Supplies,Utilities,173.89
+2025-05-01,Accessories,Salaries,3639.83
+2025-05-01,Accessories,Rent,1670.04
+2025-05-01,Accessories,Marketing,1255.06
+2025-05-01,Accessories,Logistics,821.07
+2025-05-01,Accessories,Utilities,331.33
+2025-06-01,Electronics,Salaries,56120.16
+2025-06-01,Electronics,Rent,22060.98
+2025-06-01,Electronics,Marketing,15911.21
+2025-06-01,Electronics,Logistics,11889.27
+2025-06-01,Electronics,Utilities,5139.36
+2025-06-01,Furniture,Salaries,20243.1
+2025-06-01,Furniture,Rent,7063.67
+2025-06-01,Furniture,Marketing,5933.99
+2025-06-01,Furniture,Logistics,3959.13
+2025-06-01,Furniture,Utilities,1688.8
+2025-06-01,Home Appliances,Salaries,17335.2
+2025-06-01,Home Appliances,Rent,6031.35
+2025-06-01,Home Appliances,Marketing,4698.91
+2025-06-01,Home Appliances,Logistics,3648.97
+2025-06-01,Home Appliances,Utilities,1636.78
+2025-06-01,Office Supplies,Salaries,1792.98
+2025-06-01,Office Supplies,Rent,834.21
+2025-06-01,Office Supplies,Marketing,527.81
+2025-06-01,Office Supplies,Logistics,401.38
+2025-06-01,Office Supplies,Utilities,195.09
+2025-06-01,Accessories,Salaries,4190.51
+2025-06-01,Accessories,Rent,1371.38
+2025-06-01,Accessories,Marketing,1119.11
+2025-06-01,Accessories,Logistics,702.28
+2025-06-01,Accessories,Utilities,343.39
+2025-07-01,Electronics,Salaries,51382.66
+2025-07-01,Electronics,Rent,21161.49
+2025-07-01,Electronics,Marketing,16779.09
+2025-07-01,Electronics,Logistics,11502.09
+2025-07-01,Electronics,Utilities,5068.67
+2025-07-01,Furniture,Salaries,20667.02
+2025-07-01,Furniture,Rent,7047.99
+2025-07-01,Furniture,Marketing,5078.26
+2025-07-01,Furniture,Logistics,4014.42
+2025-07-01,Furniture,Utilities,2021.72
+2025-07-01,Home Appliances,Salaries,17095.7
+2025-07-01,Home Appliances,Rent,6756.87
+2025-07-01,Home Appliances,Marketing,4750.4
+2025-07-01,Home Appliances,Logistics,3142.29
+2025-07-01,Home Appliances,Utilities,1441.31
+2025-07-01,Office Supplies,Salaries,1662.06
+2025-07-01,Office Supplies,Rent,735.33
+2025-07-01,Office Supplies,Marketing,614.81
+2025-07-01,Office Supplies,Logistics,411.84
+2025-07-01,Office Supplies,Utilities,172.16
+2025-07-01,Accessories,Salaries,3662.86
+2025-07-01,Accessories,Rent,1428.88
+2025-07-01,Accessories,Marketing,1128.56
+2025-07-01,Accessories,Logistics,758.12
+2025-07-01,Accessories,Utilities,357.67
+2025-08-01,Electronics,Salaries,57859.07
+2025-08-01,Electronics,Rent,20833.77
+2025-08-01,Electronics,Marketing,17761.52
+2025-08-01,Electronics,Logistics,11462.78
+2025-08-01,Electronics,Utilities,5019.73
+2025-08-01,Furniture,Salaries,20745.07
+2025-08-01,Furniture,Rent,7591.91
+2025-08-01,Furniture,Marketing,6155.5
+2025-08-01,Furniture,Logistics,4178.26
+2025-08-01,Furniture,Utilities,1821.17
+2025-08-01,Home Appliances,Salaries,17055.37
+2025-08-01,Home Appliances,Rent,6237.11
+2025-08-01,Home Appliances,Marketing,4773.47
+2025-08-01,Home Appliances,Logistics,3333.48
+2025-08-01,Home Appliances,Utilities,1824.47
+2025-08-01,Office Supplies,Salaries,1904.48
+2025-08-01,Office Supplies,Rent,717.78
+2025-08-01,Office Supplies,Marketing,593.44
+2025-08-01,Office Supplies,Logistics,358.95
+2025-08-01,Office Supplies,Utilities,166.08
+2025-08-01,Accessories,Salaries,3933.76
+2025-08-01,Accessories,Rent,1669.2
+2025-08-01,Accessories,Marketing,1077.2
+2025-08-01,Accessories,Logistics,784.74
+2025-08-01,Accessories,Utilities,378.24
+2025-09-01,Electronics,Salaries,58166.91
+2025-09-01,Electronics,Rent,24530.39
+2025-09-01,Electronics,Marketing,17284.36
+2025-09-01,Electronics,Logistics,11409.0
+2025-09-01,Electronics,Utilities,4862.89
+2025-09-01,Furniture,Salaries,18143.32
+2025-09-01,Furniture,Rent,7726.71
+2025-09-01,Furniture,Marketing,5776.44
+2025-09-01,Furniture,Logistics,3888.81
+2025-09-01,Furniture,Utilities,1977.0
+2025-09-01,Home Appliances,Salaries,16082.93
+2025-09-01,Home Appliances,Rent,6007.43
+2025-09-01,Home Appliances,Marketing,4855.66
+2025-09-01,Home Appliances,Logistics,3048.8
+2025-09-01,Home Appliances,Utilities,1774.78
+2025-09-01,Office Supplies,Salaries,1741.14
+2025-09-01,Office Supplies,Rent,722.04
+2025-09-01,Office Supplies,Marketing,610.56
+2025-09-01,Office Supplies,Logistics,351.88
+2025-09-01,Office Supplies,Utilities,204.96
+2025-09-01,Accessories,Salaries,3803.46
+2025-09-01,Accessories,Rent,1374.3
+2025-09-01,Accessories,Marketing,1044.7
+2025-09-01,Accessories,Logistics,681.44
+2025-09-01,Accessories,Utilities,365.94
+2025-10-01,Electronics,Salaries,48464.44
+2025-10-01,Electronics,Rent,22536.94
+2025-10-01,Electronics,Marketing,17051.21
+2025-10-01,Electronics,Logistics,11648.69
+2025-10-01,Electronics,Utilities,5654.51
+2025-10-01,Furniture,Salaries,17671.12
+2025-10-01,Furniture,Rent,7855.39
+2025-10-01,Furniture,Marketing,5751.18
+2025-10-01,Furniture,Logistics,3733.99
+2025-10-01,Furniture,Utilities,2007.79
+2025-10-01,Home Appliances,Salaries,14965.61
+2025-10-01,Home Appliances,Rent,5746.39
+2025-10-01,Home Appliances,Marketing,4709.13
+2025-10-01,Home Appliances,Logistics,2977.95
+2025-10-01,Home Appliances,Utilities,1488.73
+2025-10-01,Office Supplies,Salaries,1674.8
+2025-10-01,Office Supplies,Rent,691.91
+2025-10-01,Office Supplies,Marketing,566.21
+2025-10-01,Office Supplies,Logistics,367.28
+2025-10-01,Office Supplies,Utilities,173.23
+2025-10-01,Accessories,Salaries,4208.09
+2025-10-01,Accessories,Rent,1493.37
+2025-10-01,Accessories,Marketing,1162.25
+2025-10-01,Accessories,Logistics,739.7
+2025-10-01,Accessories,Utilities,342.2
+2025-11-01,Electronics,Salaries,87241.84
+2025-11-01,Electronics,Rent,30193.83
+2025-11-01,Electronics,Marketing,22370.52
+2025-11-01,Electronics,Logistics,14610.33
+2025-11-01,Electronics,Utilities,8331.25
+2025-11-01,Furniture,Salaries,31555.62
+2025-11-01,Furniture,Rent,11667.67
+2025-11-01,Furniture,Marketing,7503.79
+2025-11-01,Furniture,Logistics,6158.61
+2025-11-01,Furniture,Utilities,2613.5
+2025-11-01,Home Appliances,Salaries,26208.09
+2025-11-01,Home Appliances,Rent,9168.69
+2025-11-01,Home Appliances,Marketing,7951.81
+2025-11-01,Home Appliances,Logistics,5314.67
+2025-11-01,Home Appliances,Utilities,2497.88
+2025-11-01,Office Supplies,Salaries,2891.03
+2025-11-01,Office Supplies,Rent,1054.86
+2025-11-01,Office Supplies,Marketing,881.11
+2025-11-01,Office Supplies,Logistics,582.14
+2025-11-01,Office Supplies,Utilities,263.67
+2025-11-01,Accessories,Salaries,5903.06
+2025-11-01,Accessories,Rent,2298.21
+2025-11-01,Accessories,Marketing,1486.59
+2025-11-01,Accessories,Logistics,1199.16
+2025-11-01,Accessories,Utilities,565.46
+2025-12-01,Electronics,Salaries,84884.53
+2025-12-01,Electronics,Rent,36088.92
+2025-12-01,Electronics,Marketing,22637.84
+2025-12-01,Electronics,Logistics,17643.79
+2025-12-01,Electronics,Utilities,7805.48
+2025-12-01,Furniture,Salaries,31426.63
+2025-12-01,Furniture,Rent,12484.05
+2025-12-01,Furniture,Marketing,9175.02
+2025-12-01,Furniture,Logistics,6068.71
+2025-12-01,Furniture,Utilities,2925.27
+2025-12-01,Home Appliances,Salaries,22768.57
+2025-12-01,Home Appliances,Rent,8666.21
+2025-12-01,Home Appliances,Marketing,7204.29
+2025-12-01,Home Appliances,Logistics,5244.36
+2025-12-01,Home Appliances,Utilities,2576.02
+2025-12-01,Office Supplies,Salaries,2701.92
+2025-12-01,Office Supplies,Rent,1263.1
+2025-12-01,Office Supplies,Marketing,861.97
+2025-12-01,Office Supplies,Logistics,624.59
+2025-12-01,Office Supplies,Utilities,249.37
+2025-12-01,Accessories,Salaries,5965.6
+2025-12-01,Accessories,Rent,2420.53
+2025-12-01,Accessories,Marketing,1823.39
+2025-12-01,Accessories,Logistics,1014.93
+2025-12-01,Accessories,Utilities,536.38

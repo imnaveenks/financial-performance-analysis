@@ -1,0 +1,20 @@
+check,passed
+No missing values,True
+No duplicate rows,True
+Unique transaction IDs,True
+Unique product IDs,True
+Unique region IDs,True
+Unique monthly department budgets,True
+Unique expense records,True
+Valid product references,True
+Valid region references,True
+Valid budget departments,True
+Valid expense departments,True
+Positive sales quantities,True
+Valid discounts,True
+Non-negative financial values,True
+Non-negative budgets,True
+Non-negative operating expenses,True
+Valid transaction dates,True
+Revenue reconciliation,True
+COGS reconciliation,True
